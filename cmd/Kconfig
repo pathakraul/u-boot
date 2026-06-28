@@ -264,6 +264,14 @@ config CMD_SBI
 	help
 	  Display information about the SBI implementation.
 
+config CMD_MPXY
+	bool "mpxy command"
+	depends on SBI_MPXY
+	help
+	  Enable the 'mpxy' U-Boot command for listing MPXY channels,
+	  reading/writing channel attributes, and sending raw messages.
+	  Includes the built-in RPMI protocol driver.
+
 config CMD_SMBIOS
 	bool "smbios"
 	depends on SMBIOS
