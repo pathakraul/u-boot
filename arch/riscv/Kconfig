@@ -473,6 +473,15 @@ config SBI_IPI
 	default y if RISCV_SMODE || SPL_RISCV_SMODE
 	depends on SMP
 
+config SBI_MPXY
+	bool "SBI MPXY generic core"
+	depends on RISCV_SMODE || SPL_RISCV_SMODE
+	help
+	  Enable the generic SBI MPXY (Message Proxy Extension) core.
+	  Provides channel discovery, shared memory setup, attribute
+	  caching, and protocol driver registration. Required by
+	  CMD_MPXY and any driver that communicates via MPXY channels.
+
 config XIP
 	bool "XIP mode"
 	help
